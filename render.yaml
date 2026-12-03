@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: koubako-cat-hotline
+    runtime: docker
+    plan: free
+    envVars:
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: DEFAULT_LANGUAGE
+        value: en-US
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_PHONE_NUMBER
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false
